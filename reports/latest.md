@@ -1,26 +1,26 @@
 # JobScout report for Amit Kumar Sahu
 
-_Generated 2026-11-28 11:17 UTC - 20 jobs_
+_Generated 2026-11-29 11:25 UTC - 20 jobs_
 
 | Score | Title | Company | Location | Link |
 |---|---|---|---|---|
-| 65 | STAFF, DATA ENGINEER | Walmart Global Tech | IN KA BANGALORE Home Office PTPP1 | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/STAFF--DATA-ENGINEER_R-2719446) |
-| 45 | SENIOR, DATA ENGINEER | Walmart Global Tech | IN TN CHENNAI Home Office Capita Land | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/SENIOR--DATA-ENGINEER_R-2697234) |
-| 30 | Software Engineer I - Backend  (Kirana Club) | Meesho | Bangalore, Karnataka | [lever](https://jobs.lever.co/meesho/73db1822-f3de-4f9f-a2b3-944ea0b03702) |
-| 25 | Senior Solutions Architect | MongoDB | London | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8419289) |
-| 25 | Senior Solutions Architect | MongoDB | Tel Aviv | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8419294) |
-| 25 | Senior Solutions Architect | MongoDB | Germany | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8419307) |
-| 10 | Software Engineer, Backend | Stripe | Seattle, WA | [greenhouse](https://stripe.com/jobs/search?gh_jid=8421091) |
-| 10 | Software Engineer, Backend  | Stripe | South San Francisco, CA | [greenhouse](https://stripe.com/jobs/search?gh_jid=8421387) |
-| 10 | Senior Software Engineer, Backend (Trust Infra) | Affirm | Remote Canada | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8199163003) |
-| 10 | Senior Software Engineer, Backend (Trust Infra) | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8199161003) |
-| 10 | Deployment Strategist | Databricks | Amsterdam, Netherlands | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8960960002) |
-| 10 | Staff Forward Deployment Strategist | Databricks | Paris, France | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8960967002) |
-| 10 | Data Scientist, Enterprise Analytics | GitLab | Remote, United Kingdom | [greenhouse](https://job-boards.greenhouse.io/gitlab/jobs/8963786002) |
-| 5 | Business Operations | Stripe | San Francisco, CA  | [greenhouse](https://stripe.com/jobs/search?gh_jid=8421413) |
-| 5 | Product Strategy & Operations, Crypto S&O | Stripe | New York, NY | [greenhouse](https://stripe.com/jobs/search?gh_jid=8421263) |
-| 5 | Software Engineer | Stripe | South San Francisco, CA  | [greenhouse](https://stripe.com/jobs/search?gh_jid=8421452) |
-| 5 | Software Engineer, Reporting Platform | Stripe | New York, NY | [greenhouse](https://stripe.com/jobs/search?gh_jid=8421367) |
-| 0 | Software Engineer | Stripe | South San Francisco, CA | [greenhouse](https://stripe.com/jobs/search?gh_jid=8421434) |
-| 0 | Software Engineer, Full Stack Atlas | Stripe | South San Francisco, CA | [greenhouse](https://stripe.com/jobs/search?gh_jid=8421000) |
-| 0 | Senior Software Engineer - Backend (Kirana Club) | Meesho | Bangalore, Karnataka | [lever](https://jobs.lever.co/meesho/1d628f96-a365-441f-967d-11e647d2f587) |
+| 0 | Senior Product Designer | Coinbase | Remote - USA | [greenhouse](https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169) |
+| 0 | Senior Software Developer - Serverless - Platform Control Plane | Elastic | Canada | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8422866&gh_jid=8422866) |
+| 0 | Senior Software Engineer - Serverless - Platform Control Plane | Elastic | United Kingdom | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8274558&gh_jid=8274558) |
+| 0 | Senior Software Engineer - Serverless - Platform Control Plane | Elastic | Ireland | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8423008&gh_jid=8423008) |
+| 0 | Senior Software Engineer - Serverless - Platform Control Plane | Elastic | Spain | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8423009&gh_jid=8423009) |
+| 0 | Senior Software Engineer - Serverless - Platform Control Plane | Elastic | Portugal | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010) |
+| 0 | Senior Software Engineer - Serverless - Platform Control Plane | Elastic | Greece | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8423011&gh_jid=8423011) |
+| 0 | Senior Software Engineer - Serverless - Platform Control Plane | Elastic | United States | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8274523&gh_jid=8274523) |
+| 0 | Manager, Data Science | Pfizer | Mexico - Mexico City | [workday](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Mexico---Mexico-City/Manager--Data-Science_4968391) |
+| 0 | Master Data Launch Analyst | Pfizer | United States - Tennessee - Memphis | [workday](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---Tennessee---Memphis/Master-Data-Launch-Analyst_4967908) |
+| 0 | Data Integration & Systems Senior Engineer | Pfizer | China - Jiangsu - Wuxi | [workday](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/China---Jiangsu---Wuxi/Data-Integration---Systems-Senior-Engineer_4961433-2) |
+| 0 | Manager, Data Science and AI | Pfizer | 8 Locations | [workday](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Netherlands---Capelle-Ad-Ijssel/Manager--Data-Science-and-AI_4968229) |
+| 0 | Senior Manager Medical Insights, Data Analyst | Pfizer | 2 Locations | [workday](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Senior-Manager-Medical-Insights--Data-Analyst_4968368-1) |
+| 0 | Director, Data Domain Enablement & Delivery Lead - AIA | Pfizer | 4 Locations | [workday](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Director--Data-Domain-Enablement---Delivery-Lead---AIA_4968301-2) |
+| 0 | Director, AIA – Commercial Agentic Data Stewardship Lead | Pfizer | 3 Locations | [workday](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Director--AIA---Commercial-Agentic-Data-Stewardship-Lead_4968300-2) |
+| 0 | Director, Commercial Data Governance and Policies Lead, AIA | Pfizer | 2 Locations | [workday](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Director--Commercial-Data-Governance-and-Policies-Lead--AIA_4968446-2) |
+| 0 | Cyber & Infrastructure Technology Senior Analyst | Pfizer | China - Liaoning - Dalian | [workday](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/China---Liaoning---Dalian/Cyber---Infrastructure-Technology-Senior-Analyst_4962145) |
+| 0 | ​​Manager, AMER LAN Engineer​ | Pfizer | United States - New York - New York City | [workday](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/XMLNAME---Manager--AMER-LAN-Engineer-_4968168-2) |
+| 0 | Director, Team Lead, Regional Engineering Group Lead | Pfizer | 2 Locations | [workday](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/India---Mumbai/Director--Team-Lead--Regional-Engineering-Group-Lead_4967821-1) |
+| 0 | Associate Director, AI/ML & Digital Health Analytics | Pfizer | 3 Locations | [workday](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---Massachusetts---Cambridge/Associate-Director--AI-ML---Digital-Health-Analytics_4966898-2) |
