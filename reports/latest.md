@@ -1,26 +1,26 @@
 # JobScout report for Amit Kumar Sahu
 
-_Generated 2026-11-30 12:50 UTC - 20 jobs_
+_Generated 2026-12-01 20:19 UTC - 20 jobs_
 
 | Score | Title | Company | Location | Link |
 |---|---|---|---|---|
-| 65 | Senior Data Engineer | Takeda | IND - Bengaluru | [workday](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Senior-Data-Engineer_R0195698-1) |
-| 30 | collections strategy | CRED | bengaluru | [lever](https://jobs.lever.co/cred/69a07ab2-3bf1-4b67-9e90-07bd0b47ae2d) |
-| 25 | Solutions Architect (Pre-sales) -  FSI (Financial Services Industry) | Databricks | Tokyo, Japan | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8937342002) |
-| 25 | Solutions Architect (Pre-sales) - Kansai Region | Databricks | Remote - Japan | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8937336002) |
-| 25 | Solutions Architect (Pre-sales) - Retail & Consumer Goods | Databricks | Tokyo, Japan | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8785059002) |
-| 25 | Solutions Architect (Pre-sales) - Utilities/ Energy | Databricks | Tokyo, Japan | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8874896002) |
-| 25 | Senior Consulting Engineer | MongoDB | Mumbai | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8428072) |
-| 10 | Sr. Solutions Enigneer (Pre-sales) - Digital Native Business (DNB)  | Databricks | Tokyo, Japan | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8785041002) |
-| 5 | Legal Entity Controller | Stripe | Bangalore | [greenhouse](https://stripe.com/jobs/search?gh_jid=8364864) |
-| 5 | Senior Software Engineer - Builder Experience - Platform Engineering Productivity | Elastic | United States | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060) |
-| 5 | Senior Customer Engineer, Digital Natives | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8392921?gh_jid=8392921) |
-| 0 | Account Executive, Enterprise, Irish Market  | Stripe | Dublin | [greenhouse](https://stripe.com/jobs/search?gh_jid=8420599) |
-| 0 | Account Executive , New Business - Italy  | Stripe | Milan, Italy  | [greenhouse](https://stripe.com/jobs/search?gh_jid=8421102) |
-| 0 | Senior Associate, New Initiatives Sales | Razorpay | Bengaluru | [greenhouse](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757682005) |
-| 0 | Senior Manager, Strategic Accounts | Razorpay | Bengaluru | [greenhouse](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759082005) |
-| 0 | contact centre platform specialist | CRED | bengaluru | [lever](https://jobs.lever.co/cred/9db9ef42-d80c-4a80-a872-09d5c9f1a38e) |
-| 0 | Deployment Strategist, FDE | Databricks | Tokyo, Japan | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8922947002) |
-| 0 | Senior Staff Security Assurance Engineer - Public Sector | Databricks | Remote - Virginia; Remote - Washington D.C.; United States | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002) |
-| 0 | Senior Software Engineer - Node - Search Inference - Platform | Elastic | Israel | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8419304&gh_jid=8419304) |
-| 0 | Senior Software Engineer - Node - Search Inference - Platform | Elastic | Greece | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8412110&gh_jid=8412110) |
+| 65 | Data Engineering Senior Engineer | Takeda | IND - Bengaluru | [workday](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Data-Engineering-Senior-Engineer_R0194854) |
+| 45 | Solutions Architect | MongoDB | Bengaluru | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8432658) |
+| 30 | Sr. Solutions Engineer | Databricks | Bengaluru, India | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8885067002) |
+| 25 | Crypto Operations Specialist | Robinhood | Menlo Park, CA; New York, NY | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407) |
+| 25 | Solutions Architect, CustomerLake  | Databricks | Amsterdam, Netherlands | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8967229002) |
+| 25 | Solutions Architect, CustomerLake  | Databricks | Paris, France | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8967226002) |
+| 25 | Solutions Architect, CustomerLake  | Databricks | Berlin, Germany; Munich, Germany | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8967232002) |
+| 25 | Solutions Architect, CustomerLake  | Databricks | London, United Kingdom | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8927851002) |
+| 25 | Senior Pre-Sales Solutions Architect | MongoDB | Boston | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=7409331) |
+| 25 | Senior Solutions Architect | MongoDB | Israel | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8429866) |
+| 25 | Solutions Architect | MongoDB | Gurugram | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8432647) |
+| 15 | Senior Software Engineer, Fullstack (Capital Orchestration) | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8208580003) |
+| 10 | Analytics Manager, Full Stack | Affirm | Remote US; San Francisco, California, United States | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8039111003) |
+| 10 | Enterprise Risk Management Intern (Summer 2027) | Robinhood | Washington, DC | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861) |
+| 10 | Internal Audit Intern (Summer 2027) | Robinhood | Chicago, IL; Menlo Park, CA | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547) |
+| 10 | Senior Quality Software Engineer, Agentic Applications  | Scale AI | San Francisco, CA | [greenhouse](https://job-boards.greenhouse.io/scaleai/jobs/4758377005) |
+| 10 | Senior Security Research Engineer, MLOps | Elastic | United States | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8412102&gh_jid=8412102) |
+| 10 | Intermediate Backend Engineer, Abuse Engineering | GitLab | Remote, Canada | [greenhouse](https://job-boards.greenhouse.io/gitlab/jobs/8950620002) |
+| 5 | Analytics Engineer | Stripe | New York or San Francisco | [greenhouse](https://stripe.com/jobs/search?gh_jid=8430938) |
+| 5 | Integration Reliability Engineer, Payment Intelligence | Stripe | Toronto | [greenhouse](https://stripe.com/jobs/search?gh_jid=8429801) |
