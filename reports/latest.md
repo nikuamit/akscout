@@ -1,26 +1,14 @@
 # JobScout report for Amit Kumar Sahu
 
-_Generated 2026-12-05 11:26 UTC - 20 jobs_
+_Generated 2026-12-06 11:19 UTC - 8 jobs_
 
 | Score | Title | Company | Location | Link |
 |---|---|---|---|---|
-| 30 | Senior Solutions Engineer | Databricks | Delhi, India | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8972004002) |
-| 30 | Senior Solutions Engineer | Databricks | Bengaluru, India | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8918882002) |
-| 30 | Senior Solutions Engineer | Databricks | Mumbai, India | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8972003002) |
-| 25 | Associate Solutions Architect | MongoDB | Dublin, Ireland | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8447084) |
-| 25 | Senior Solutions Architect | MongoDB | Barcelona | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8433616) |
-| 10 | GTM Systems Lead | Brex | San Francisco, California, United States | [greenhouse](https://www.brex.com/careers/8971763002?gh_jid=8971763002) |
-| 10 | GTM Systems Lead | Brex | Vancouver, British Columbia, Canada | [greenhouse](https://www.brex.com/careers/8972923002?gh_jid=8972923002) |
-| 10 | GTM Systems Lead | Brex | New York, New York, United States | [greenhouse](https://www.brex.com/careers/8972920002?gh_jid=8972920002) |
-| 10 | GTM Systems Lead | Brex | Seattle, Washington, United States | [greenhouse](https://www.brex.com/careers/8972921002?gh_jid=8972921002) |
-| 10 | Senior Site Reliability Engineer (SRE & Platform Reliability) | Affirm | Remote Poland | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8218346003) |
-| 10 | Senior Site Reliability Engineer (SRE & Platform Reliability) | Affirm | Remote Spain | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8218344003) |
-| 10 | Senior Software Engineer, Backend (International Payments) | Affirm | Remote UK | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8201467003) |
-| 10 | Software Engineer I, Backend | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
-| 10 | Software Engineer I, Backend  | Affirm | Remote Canada | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8222698003) |
-| 10 | Staff Software Engineer, Full Stack (App Experience) | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8216745003) |
-| 10 | Staff Software Engineer, Full Stack (App Experience) | Affirm | Remote Canada | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8216747003) |
-| 5 | Complaints Analyst III | Coinbase | Remote - Singapore | [greenhouse](https://www.coinbase.com/careers/positions/8439452?gh_jid=8439452) |
-| 5 | Complaints Analyst III | Coinbase | Remote - Singapore | [greenhouse](https://www.coinbase.com/careers/positions/8439450?gh_jid=8439450) |
-| 5 | Software Engineer | Coinbase | Remote - USA | [greenhouse](https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733) |
-| 5 | Consulting Architect - Security | Elastic | Singapore | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8442528&gh_jid=8442528) |
+| 0 | BSA Compliance Lead - Affirm Bank | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8219408003) |
+| 0 | Senior Client Account Manager  (eCommerce) - Greater China Region | Pinterest | Singapore, SG | [greenhouse](https://www.pinterestcareers.com/jobs/?gh_jid=8450284) |
+| 0 | Sr  Client Account Manager (Entertainment App) - Greater China Region | Pinterest | Singapore, SG | [greenhouse](https://www.pinterestcareers.com/jobs/?gh_jid=8450299) |
+| 0 | (USA) Staff, Data Scientist | Walmart Global Tech | (USA) AR BENTONVILLE 08098 HOME OFFICE | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-AR-BENTONVILLE-08098-HOME-OFFICE/XMLNAME--USA--Staff--Data-Scientist_R-2723754-1) |
+| 0 | Service Shop Entry Technician - Raymond, NH (1st Shift) | Walmart Global Tech | US NH RAYMOND 06730 MAINTENANCE TRUCKING | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/US-NH-RAYMOND-06730-MAINTENANCE-TRUCKING/Service-Shop-Entry-Technician---Raymond--NH--1st-Shift-_R-2696596) |
+| 0 | Service Shop Preventative Maintenance Technician - Grove City, OH (2nd Shift) | Walmart Global Tech | (USA) OH GROVE CITY 06724 MAINTENANCE TRUCKING | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-OH-GROVE-CITY-06724-MAINTENANCE-TRUCKING/Service-Shop-Preventative-Maintenance-Technician---Grove-City--OH--2nd-Shift-_R-2697375) |
+| 0 | Service Shop Preventative Maintenance Technician - Midway, TN (2nd Shift) | Walmart Global Tech | (USA) TN MIDWAY 06739 MAINTENANCE TRUCKING | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-TN-MIDWAY-06739-MAINTENANCE-TRUCKING/Service-Shop-Preventative-Maintenance-Technician---Midway--TN--2nd-Shift-_R-2697527) |
+| 0 | Brand Social Manager I | Uber | San Francisco, CA, United States | [oracle_hcm](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/305046) |
