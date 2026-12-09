@@ -1,26 +1,26 @@
 # JobScout report for Amit Kumar Sahu
 
-_Generated 2026-12-08 13:54 UTC - 20 jobs_
+_Generated 2026-12-09 15:53 UTC - 20 jobs_
 
 | Score | Title | Company | Location | Link |
 |---|---|---|---|---|
-| 45 | Senior Forward Deployed Engineer (Retail) | Databricks | Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002) |
-| 45 | Technical Services Engineer | MongoDB | Bengaluru | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8445058) |
-| 30 | Senior Manager - FnE | Meesho | Bangalore, Karnataka | [lever](https://jobs.lever.co/meesho/af4d728a-83c1-4354-8e51-c03329e975ee) |
-| 25 | Associate Solutions Architect | MongoDB | Austin; Boston | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8443438) |
-| 25 | Senior Software Engineer | MongoDB | Munich | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8429878) |
-| 25 | Senior Solutions Architect | MongoDB | Mexico City | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8411768) |
-| 25 | Senior Solutions Architect, Public Sector | MongoDB | Tysons | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8439327) |
-| 25 | Solutions Architect | MongoDB | Gurugram | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8443331) |
-| 25 | Technical Services Engineer | MongoDB | Gurugram | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8461650) |
-| 17 | Advisory Solutions Architect, Public Sector | MongoDB | Tysons | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8446433) |
-| 12 | 2027 Summer Internship Program: Process Data Engineer Intern | Takeda | Lexington, MA | [workday](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752) |
-| 10 | Software Engineer I, Backend (Edge Traffic)    | Affirm | Remote Canada | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8208526003) |
-| 10 | Security Research Analyst, WAF Managed Rules | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8457916?gh_jid=8457916) |
-| 5 | Deal Pricing Lead | Stripe | SF, NYC, Seattle, Chicago, Remote | [greenhouse](https://stripe.com/jobs/search?gh_jid=8397983) |
-| 5 | Support Process Program Manager | Stripe | Mexico City | [greenhouse](https://stripe.com/jobs/search?gh_jid=8439330) |
-| 5 | Complaints Analyst III | Coinbase | Remote - Singapore | [greenhouse](https://www.coinbase.com/careers/positions/8445083?gh_jid=8445083) |
-| 5 | Senior Software Engineer - Platform InfraSec - Canada - Remote | Grafana Labs | Canada (Remote) | [greenhouse](https://job-boards.greenhouse.io/grafanalabs/jobs/6281744004) |
-| 5 | Senior Software Engineer - Platform InfraSec - US - Remote | Grafana Labs | United States (Remote) | [greenhouse](https://job-boards.greenhouse.io/grafanalabs/jobs/6281742004) |
-| 5 | Senior Software Developer - Storage Engine, Database Internals - Elasticsearch | Elastic | Canada | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8418949&gh_jid=8418949) |
-| 5 | Senior Software Engineer - Storage Engine, Database Internals - Elasticsearch | Elastic | Romania | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8418956&gh_jid=8418956) |
+| 37 | Director, Analytics | MongoDB | Bengaluru | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8456862) |
+| 30 | lending partnerships | CRED | bengaluru | [lever](https://jobs.lever.co/cred/8a9aaa64-fddd-4369-80f5-44f9bfd463ed) |
+| 25 | Solutions Architect - Public Sector (SLED) | Databricks | Austin, Texas; Philadelphia, Pennsylvania | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002) |
+| 25 | Senior Solutions Architect (Pre-Sales) | MongoDB | Detroit | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8463009) |
+| 25 | Senior Solutions Architect, Public Sector | MongoDB | Tysons | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8463012) |
+| 17 | Director, Analytics | MongoDB | Gurugram | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8466524) |
+| 15 | Data Analytics Engineer | Coinbase | Remote - USA | [greenhouse](https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396) |
+| 15 | Sr. Software Engineer, Big Data, tvScientific | Pinterest | San Francisco, CA, US; Remote, US | [greenhouse](https://www.pinterestcareers.com/jobs/?gh_jid=8402429) |
+| 10 | Technical Account Manager  | Stripe | Ireland  | [greenhouse](https://stripe.com/jobs/search?gh_jid=8324988) |
+| 10 | Senior Software Engineer, Backend (Identity International) | Affirm | Remote UK | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8229177003) |
+| 10 | Senior Solutions Engineer - Nordics Geo | Databricks | Stockholm, Sweden | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8933011002) |
+| 5 | Associate Business Analyst | Razorpay | Bengaluru | [greenhouse](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761648005) |
+| 5 | Security Risk Management Operations Lead, Third Party Program | Affirm | Remote Canada | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8209367003) |
+| 5 | Security Risk Management Operations Lead, Third Party Program | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8209365003) |
+| 5 | Senior Performance Marketing Manager, Paid Social | Robinhood | Menlo Park, CA; New York, NY | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8464138?t=gh_src=&gh_jid=8464138) |
+| 5 | Senior SAP (FPSL) Engineer | Robinhood | Luxembourg, Luxembourg (Bitstamp) | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8463606?t=gh_src=&gh_jid=8463606) |
+| 5 | AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus) | Databricks | Maryland; Virginia; Washington, D.C. | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002) |
+| 5 | Site Reliability Engineer, Infrastructure & Security | Scale AI | Washington, DC | [greenhouse](https://job-boards.greenhouse.io/scaleai/jobs/4761821005) |
+| 5 | AI Staff Application Security Engineer - Germany - Remote | Grafana Labs | Germany (Remote) | [greenhouse](https://job-boards.greenhouse.io/grafanalabs/jobs/6285000004) |
+| 5 | AI Staff Application Security Engineer - Ireland - Remote | Grafana Labs | Republic of Ireland (Remote) | [greenhouse](https://job-boards.greenhouse.io/grafanalabs/jobs/6284998004) |
