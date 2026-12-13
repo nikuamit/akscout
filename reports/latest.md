@@ -1,26 +1,26 @@
 # JobScout report for Amit Kumar Sahu
 
-_Generated 2026-12-12 17:40 UTC - 20 jobs_
+_Generated 2026-12-13 16:58 UTC - 20 jobs_
 
 | Score | Title | Company | Location | Link |
 |---|---|---|---|---|
-| 65 | Sr. Data Engineer | Visa | IN - Bengaluru, India | [workday](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Sr-Data-Engineer_REF090418W-1) |
-| 65 | Sr. Data Engineer-Metadata Management - Data Lineage - Data Catalog & Governance Tools- 3+yrs- 6 yrs (Open) | Visa | IN - Bengaluru, India | [workday](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Sr-Data-Engineer-Metadata-Management---Data-Lineage---Data-Catalog---Governance-Tools--3-yrs--6-yrs--Open-_REF091008W) |
-| 60 | Data Engineer- 6months - 2 yrs exp | Visa | IN - Bengaluru, India | [workday](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer_REF091478W) |
-| 60 | Manager - Data Engineering, VCA-X | Visa | IN - Bengaluru, India | [workday](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Manager---Data-Engineering--VCA-X_REF088859W) |
-| 60 | Data platform Engineer- Java, Scala ,Hadoop,Hive,Spark,Trino, StarRocks,ClickHouse,Data Engineering-1-2yrs | Visa | IN - Bengaluru, India | [workday](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-platform-Engineer-REF089928W-Java--Scala-Hadoop-Hive-Spark-Trino--StarRocks-ClickHouse-Data-Engineering-1-2yrs_REF091214W) |
-| 25 | Senior Product Manager, Analytics Engine | MongoDB | New York City; United States | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8398697) |
-| 25 | Senior Product Manager, Analytics Engine | MongoDB | Montreal; Quebec; Toronto | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8398699) |
-| 25 | Senior Solutions Architect | MongoDB | Chicago | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8447090) |
-| 25 | Revenue Data Scientist | Gusto | Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid | [greenhouse](https://job-boards.greenhouse.io/gusto/jobs/8039553) |
-| 10 | Technology Controls Analyst | Coinbase | Remote - USA | [greenhouse](https://www.coinbase.com/careers/positions/8464288?gh_jid=8464288) |
-| 5 | GTM Territory Operations, Senior Lead | Stripe | Chicago, Remote | [greenhouse](https://stripe.com/jobs/search?gh_jid=8475690) |
-| 5 | Risk Partnerships Manager | Stripe | Singapore | [greenhouse](https://stripe.com/jobs/search?gh_jid=8248499) |
-| 5 | Analytics Lead, Full Stack (Merchant Pricing) | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8223054003) |
-| 5 | Analytics Lead, Full Stack (Merchant Pricing) | Affirm | Remote Canada | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8223056003) |
-| 5 | Finance & Strategy Manager | Robinhood | Chicago, IL; Menlo Park, CA; New York, NY; Washington, DC | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8448776?t=gh_src=&gh_jid=8448776) |
-| 5 | Software Engineer - Sr. Consultant level (10 - 13 years of exp in Python, strong GenAI solution development, Azure OpenAI, Azure AI Foundry, Azure AI Search) | Visa | IN - Bengaluru, India | [workday](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Software-Engineer---Sr-Consultant-level--10---13-years-of-exp-in-Python--strong-GenAI-solution-development--Azure-OpenAI--Azure-AI-Foundry--Azure-AI-Search-_REF091451W-1) |
-| 5 | Software Engineer - Sr. Consultant level (10+ Yrs, AI, Java/Python, RAG) | Visa | IN - Bengaluru, India | [workday](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Software-Engineer---Sr-Consultant-level--10--Yrs--AI-ML--Java-Python--RAG-_REF091301W-1) |
-| 5 | Software Engineer II – Platform Observability & Analytics | Elastic | Greece | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8477759&gh_jid=8477759) |
-| 5 | Software Engineer II – Platform Observability & Analytics | Elastic | Poland | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8477763&gh_jid=8477763) |
-| 5 | Software Engineer II – Platform Observability & Analytics | Elastic | Ireland | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8477762&gh_jid=8477762) |
+| 40 | Data Engineer | Takeda | USA - MA - Cambridge | [workday](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/USA---MA---Cambridge/Data-Engineer_R0193906) |
+| 10 | Technical Program Manager, Data Center Spares and RMA | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8384330?gh_jid=8384330) |
+| 5 | Senior Customer Engineer, iGaming  | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8414004?gh_jid=8414004) |
+| 0 | Head of Small Business & Startup Sales | Brex | New York, New York, United States | [greenhouse](https://www.brex.com/careers/8984570002?gh_jid=8984570002) |
+| 0 | Head of Small Business & Startup Sales | Brex | San Francisco, California, United States | [greenhouse](https://www.brex.com/careers/8984568002?gh_jid=8984568002) |
+| 0 | Head of Small Business & Startup Sales | Brex | Seattle, Washington, United States | [greenhouse](https://www.brex.com/careers/8984569002?gh_jid=8984569002) |
+| 0 | Senior Technical Program Manager, CDP & Coinbase for Agents | Coinbase | Remote - USA | [greenhouse](https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111) |
+| 0 | Senior Technical Program Manager, Onboarding, Growth & Yield | Coinbase | Remote - USA | [greenhouse](https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646) |
+| 0 | Senior Account Executive, Strategic Digital Natives  | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8463701?gh_jid=8463701) |
+| 0 | Enterprise Account Manager | Freshworks | Paris, , France | [smartrecruiters](https://jobs.smartrecruiters.com/Freshworks/744000166820929) |
+| 0 | Territory Business Manager - PI - San Francisco | Takeda | USA - CA - San Francisco | [workday](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/USA---CA---San-Francisco/Territory-Business-Manager---PI---San-Francisco_R0195976-1) |
+| 0 | Salesforce Marketing Cloud Senior  Software Developer | Takeda | MEX - Santa Fe | [workday](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/MEX---Santa-Fe/Salesforce-Marketing-Cloud-Senior--Software-Developer_R0178956) |
+| 0 | Advisor - TDA 2026 Drug Discovery and Development Internship – Intern to Full Time (Ph.D.) | Eli Lilly | 8 Locations | [workday](https://lilly.wd115.myworkdayjobs.com/en-US/CMP/job/US-Indianapolis-IN/Advisor---TDA-2026-Drug-Discovery-and-Development-Internship---Intern-to-Full-Time--PhD-_R-117213) |
+| 0 | TDA Undergrad and Master's Drug Discovery and Development - Intern to Full Time 2026 | Eli Lilly | 6 Locations | [workday](https://lilly.wd115.myworkdayjobs.com/en-US/CMP/job/US-Indianapolis-IN/TDA-Undergrad-and-Master-s-Drug-Discovery-and-Development---Intern-to-Full-Time-2026_R-112039) |
+| 0 | Postdoctoral Scientist - TDA 2026 Drug Discovery and Development Internship – Intern to Full Time (Ph.D.) | Eli Lilly | 8 Locations | [workday](https://lilly.wd115.myworkdayjobs.com/en-US/CMP/job/US-Indianapolis-IN/Postdoctoral-Scientist---TDA-2026-Drug-Discovery-and-Development-Internship---Intern-to-Full-Time--PhD-_R-117216) |
+| 0 | (USA) Group Director, Data Science | Walmart Global Tech | Bentonville, AR | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/XMLNAME--USA--Group-Director--Data-Science_R-2682402-1) |
+| 0 | Service Shop Entry Technician - Hope Mills, NC | Walmart Global Tech | (USA) NC HOPE MILLS 06740 MAINTENANCE TRUCKING | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-NC-HOPE-MILLS-06740-MAINTENANCE-TRUCKING/Service-Shop-Entry-Technician---Hope-Mills--NC_R-2713424) |
+| 0 | Service Shop Entry Technician - Laurens, SC | Walmart Global Tech | (USA) SC LAURENS 06715 MAINTENANCE TRUCKING | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-SC-LAURENS-06715-MAINTENANCE-TRUCKING/Service-Shop-Entry-Technician---Laurens--SC_R-2713184) |
+| 0 | (USA) Seasonal Whse Associate-LOGS - S2 IB | Walmart Global Tech | (USA) GA LITHIA SPRINGS 04993 ECOMM WHSE LOGISTICS | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-GA-LITHIA-SPRINGS-04993-ECOMM-WHSE-LOGISTICS/XMLNAME--USA--Seasonal-Whse-Associate-LOGS---S2-IB_R-2713745) |
+| 0 | (USA) Seasonal Whse Associate-LOGS - S5 OB | Walmart Global Tech | (USA) GA LITHIA SPRINGS 04993 ECOMM WHSE LOGISTICS | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-GA-LITHIA-SPRINGS-04993-ECOMM-WHSE-LOGISTICS/XMLNAME--USA--Seasonal-Whse-Associate-LOGS---S5-OB_R-2713439) |
