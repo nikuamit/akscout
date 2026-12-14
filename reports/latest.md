@@ -1,26 +1,26 @@
 # JobScout report for Amit Kumar Sahu
 
-_Generated 2026-12-13 16:58 UTC - 20 jobs_
+_Generated 2026-12-14 18:23 UTC - 20 jobs_
 
 | Score | Title | Company | Location | Link |
 |---|---|---|---|---|
-| 40 | Data Engineer | Takeda | USA - MA - Cambridge | [workday](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/USA---MA---Cambridge/Data-Engineer_R0193906) |
-| 10 | Technical Program Manager, Data Center Spares and RMA | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8384330?gh_jid=8384330) |
-| 5 | Senior Customer Engineer, iGaming  | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8414004?gh_jid=8414004) |
-| 0 | Head of Small Business & Startup Sales | Brex | New York, New York, United States | [greenhouse](https://www.brex.com/careers/8984570002?gh_jid=8984570002) |
-| 0 | Head of Small Business & Startup Sales | Brex | San Francisco, California, United States | [greenhouse](https://www.brex.com/careers/8984568002?gh_jid=8984568002) |
-| 0 | Head of Small Business & Startup Sales | Brex | Seattle, Washington, United States | [greenhouse](https://www.brex.com/careers/8984569002?gh_jid=8984569002) |
-| 0 | Senior Technical Program Manager, CDP & Coinbase for Agents | Coinbase | Remote - USA | [greenhouse](https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111) |
-| 0 | Senior Technical Program Manager, Onboarding, Growth & Yield | Coinbase | Remote - USA | [greenhouse](https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646) |
-| 0 | Senior Account Executive, Strategic Digital Natives  | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8463701?gh_jid=8463701) |
-| 0 | Enterprise Account Manager | Freshworks | Paris, , France | [smartrecruiters](https://jobs.smartrecruiters.com/Freshworks/744000166820929) |
-| 0 | Territory Business Manager - PI - San Francisco | Takeda | USA - CA - San Francisco | [workday](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/USA---CA---San-Francisco/Territory-Business-Manager---PI---San-Francisco_R0195976-1) |
-| 0 | Salesforce Marketing Cloud Senior  Software Developer | Takeda | MEX - Santa Fe | [workday](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/MEX---Santa-Fe/Salesforce-Marketing-Cloud-Senior--Software-Developer_R0178956) |
-| 0 | Advisor - TDA 2026 Drug Discovery and Development Internship – Intern to Full Time (Ph.D.) | Eli Lilly | 8 Locations | [workday](https://lilly.wd115.myworkdayjobs.com/en-US/CMP/job/US-Indianapolis-IN/Advisor---TDA-2026-Drug-Discovery-and-Development-Internship---Intern-to-Full-Time--PhD-_R-117213) |
-| 0 | TDA Undergrad and Master's Drug Discovery and Development - Intern to Full Time 2026 | Eli Lilly | 6 Locations | [workday](https://lilly.wd115.myworkdayjobs.com/en-US/CMP/job/US-Indianapolis-IN/TDA-Undergrad-and-Master-s-Drug-Discovery-and-Development---Intern-to-Full-Time-2026_R-112039) |
-| 0 | Postdoctoral Scientist - TDA 2026 Drug Discovery and Development Internship – Intern to Full Time (Ph.D.) | Eli Lilly | 8 Locations | [workday](https://lilly.wd115.myworkdayjobs.com/en-US/CMP/job/US-Indianapolis-IN/Postdoctoral-Scientist---TDA-2026-Drug-Discovery-and-Development-Internship---Intern-to-Full-Time--PhD-_R-117216) |
-| 0 | (USA) Group Director, Data Science | Walmart Global Tech | Bentonville, AR | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/XMLNAME--USA--Group-Director--Data-Science_R-2682402-1) |
-| 0 | Service Shop Entry Technician - Hope Mills, NC | Walmart Global Tech | (USA) NC HOPE MILLS 06740 MAINTENANCE TRUCKING | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-NC-HOPE-MILLS-06740-MAINTENANCE-TRUCKING/Service-Shop-Entry-Technician---Hope-Mills--NC_R-2713424) |
-| 0 | Service Shop Entry Technician - Laurens, SC | Walmart Global Tech | (USA) SC LAURENS 06715 MAINTENANCE TRUCKING | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-SC-LAURENS-06715-MAINTENANCE-TRUCKING/Service-Shop-Entry-Technician---Laurens--SC_R-2713184) |
-| 0 | (USA) Seasonal Whse Associate-LOGS - S2 IB | Walmart Global Tech | (USA) GA LITHIA SPRINGS 04993 ECOMM WHSE LOGISTICS | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-GA-LITHIA-SPRINGS-04993-ECOMM-WHSE-LOGISTICS/XMLNAME--USA--Seasonal-Whse-Associate-LOGS---S2-IB_R-2713745) |
-| 0 | (USA) Seasonal Whse Associate-LOGS - S5 OB | Walmart Global Tech | (USA) GA LITHIA SPRINGS 04993 ECOMM WHSE LOGISTICS | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-GA-LITHIA-SPRINGS-04993-ECOMM-WHSE-LOGISTICS/XMLNAME--USA--Seasonal-Whse-Associate-LOGS---S5-OB_R-2713439) |
+| 45 | Senior Solutions Architect | MongoDB | Bengaluru | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8484559) |
+| 25 | Solutions Architect UAE | Databricks | Dubai, United Arab Emirates | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8976028002) |
+| 25 | Senior Solutions Architect | MongoDB | Columbus | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8457293) |
+| 25 | Senior Solutions Architect | MongoDB | Mumbai | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8476006) |
+| 25 | Senior Solutions Architect - Dutch Speaking | MongoDB | Barcelona | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8468096) |
+| 10 | Forward Deployed Engineer | Databricks | London, United Kingdom | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8969769002) |
+| 10 | Manager II, Engineering | Pinterest | Singapore, SG | [greenhouse](https://www.pinterestcareers.com/jobs/?gh_jid=8458115) |
+| 5 | Product Support Manager  | Stripe | Dublin | [greenhouse](https://stripe.com/jobs/search?gh_jid=8353947) |
+| 5 | Lead Software Development Engineer | Razorpay | Bengaluru | [greenhouse](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005) |
+| 5 | business analyst – business finance, strategy, and ir | CRED | bengaluru | [lever](https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f) |
+| 5 | Director, Field Engineering – CustomerLake (AMER) | Databricks | United States | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002) |
+| 5 | Senior Solutions Architect (Search & AI) | MongoDB | Barcelona | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8456801) |
+| 0 | Deal Pricing Manager | Stripe | Dublin | [greenhouse](https://stripe.com/jobs/search?gh_jid=8465121) |
+| 0 | Head of Startup & Investor Partnership, EMEA | Stripe | London | [greenhouse](https://stripe.com/jobs/search?gh_jid=8437830) |
+| 0 | OpenRouter Developer Product Marketing Manager | Stripe | SF, NYC, Seattle, Remote | [greenhouse](https://stripe.com/jobs/search?gh_jid=8445145) |
+| 0 | OpenRouter Enterprise Product Marketing Manager | Stripe | SF, NY, Seattle, Remote | [greenhouse](https://stripe.com/jobs/search?gh_jid=8445166) |
+| 0 | Fraud Investigator | Robinhood | Chicago, IL; Denver, CO; Lake Mary, FL; Westlake, TX | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8477226?t=gh_src=&gh_jid=8477226) |
+| 0 | Senior Software Engineer (Wallet Payment) | Coinbase | Remote - USA | [greenhouse](https://www.coinbase.com/careers/positions/8477169?gh_jid=8477169) |
+| 0 | associate legal counsel | CRED | bengaluru | [lever](https://jobs.lever.co/cred/3a967a7c-333b-439f-b5e5-5773489bcf20) |
+| 0 | Manager / Senior Manager : HRBP | Meesho | Bangalore, Karnataka | [lever](https://jobs.lever.co/meesho/0770ebb0-71ea-41a4-bbb4-863524e11255) |
