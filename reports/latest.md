@@ -1,26 +1,26 @@
 # JobScout report for Amit Kumar Sahu
 
-_Generated 2026-12-14 18:23 UTC - 20 jobs_
+_Generated 2026-12-15 22:32 UTC - 20 jobs_
 
 | Score | Title | Company | Location | Link |
 |---|---|---|---|---|
-| 45 | Senior Solutions Architect | MongoDB | Bengaluru | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8484559) |
-| 25 | Solutions Architect UAE | Databricks | Dubai, United Arab Emirates | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8976028002) |
-| 25 | Senior Solutions Architect | MongoDB | Columbus | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8457293) |
-| 25 | Senior Solutions Architect | MongoDB | Mumbai | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8476006) |
-| 25 | Senior Solutions Architect - Dutch Speaking | MongoDB | Barcelona | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8468096) |
-| 10 | Forward Deployed Engineer | Databricks | London, United Kingdom | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8969769002) |
-| 10 | Manager II, Engineering | Pinterest | Singapore, SG | [greenhouse](https://www.pinterestcareers.com/jobs/?gh_jid=8458115) |
-| 5 | Product Support Manager  | Stripe | Dublin | [greenhouse](https://stripe.com/jobs/search?gh_jid=8353947) |
-| 5 | Lead Software Development Engineer | Razorpay | Bengaluru | [greenhouse](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005) |
-| 5 | business analyst – business finance, strategy, and ir | CRED | bengaluru | [lever](https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f) |
-| 5 | Director, Field Engineering – CustomerLake (AMER) | Databricks | United States | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002) |
-| 5 | Senior Solutions Architect (Search & AI) | MongoDB | Barcelona | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8456801) |
-| 0 | Deal Pricing Manager | Stripe | Dublin | [greenhouse](https://stripe.com/jobs/search?gh_jid=8465121) |
-| 0 | Head of Startup & Investor Partnership, EMEA | Stripe | London | [greenhouse](https://stripe.com/jobs/search?gh_jid=8437830) |
-| 0 | OpenRouter Developer Product Marketing Manager | Stripe | SF, NYC, Seattle, Remote | [greenhouse](https://stripe.com/jobs/search?gh_jid=8445145) |
-| 0 | OpenRouter Enterprise Product Marketing Manager | Stripe | SF, NY, Seattle, Remote | [greenhouse](https://stripe.com/jobs/search?gh_jid=8445166) |
-| 0 | Fraud Investigator | Robinhood | Chicago, IL; Denver, CO; Lake Mary, FL; Westlake, TX | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8477226?t=gh_src=&gh_jid=8477226) |
-| 0 | Senior Software Engineer (Wallet Payment) | Coinbase | Remote - USA | [greenhouse](https://www.coinbase.com/careers/positions/8477169?gh_jid=8477169) |
-| 0 | associate legal counsel | CRED | bengaluru | [lever](https://jobs.lever.co/cred/3a967a7c-333b-439f-b5e5-5773489bcf20) |
-| 0 | Manager / Senior Manager : HRBP | Meesho | Bangalore, Karnataka | [lever](https://jobs.lever.co/meesho/0770ebb0-71ea-41a4-bbb4-863524e11255) |
+| 25 | Forward Deployed Engineer- Montreal, CA | Databricks | Montréal, Canada | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8980152002) |
+| 25 | Forward Deployed Engineer- Toronto, CA | Databricks | Toronto, Canada | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8980150002) |
+| 25 | Senior Solutions Architect (Thai Speaking) | MongoDB | Malaysia | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8486834) |
+| 25 | Solutions Architect - Dutch Speaking | MongoDB | Barcelona | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8487846) |
+| 10 | Deployment Strategist | Databricks | London, United Kingdom | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8969713002) |
+| 10 | Senior Engineering Manager, Security Foundations | Scale AI | San Francisco, CA | [greenhouse](https://job-boards.greenhouse.io/scaleai/jobs/4764248005) |
+| 10 | Senior Full-Stack Software Engineer (Defense), GPS | Scale AI | Doha, Qatar  | [greenhouse](https://job-boards.greenhouse.io/scaleai/jobs/4764342005) |
+| 5 | Finance & Strategy Analyst, Crypto | Stripe | SF, SEA, NYC, CHI  | [greenhouse](https://stripe.com/jobs/search?gh_jid=8477964) |
+| 5 | Payments Fraud Investigator | Stripe | Dublin, Ireland | [greenhouse](https://stripe.com/jobs/search?gh_jid=8486948) |
+| 5 | Program Manager, Solutions Architecture (Product Interlock) | Stripe | USA | [greenhouse](https://stripe.com/jobs/search?gh_jid=8465119) |
+| 5 | Solutions Architect, Canada | Stripe | Toronto, Canada | [greenhouse](https://stripe.com/jobs/search?gh_jid=8477562) |
+| 5 | Strategy & Operations Business Partner, International Renewals | Stripe | Dublin | [greenhouse](https://stripe.com/jobs/search?gh_jid=8476324) |
+| 5 | Lead Software Development Engineer | Razorpay | Bengaluru | [greenhouse](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005) |
+| 5 | Applications Engineer, Corporate Systems | Robinhood | Menlo Park, CA | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8348044?t=gh_src=&gh_jid=8348044) |
+| 5 | Software Engineer II, Backend | Robinhood | Menlo Park, CA; New York, NY | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src=&gh_jid=8477890) |
+| 5 | Staff Web Engineer, Advisory Products | Robinhood | Toronto, Canada | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8302246?t=gh_src=&gh_jid=8302246) |
+| 5 | AI Engineer – Forward Deployed Engineering (AI FDE) | Databricks | United States | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) |
+| 5 | Senior Cost Accountant | Scale AI | San Francisco, CA | [greenhouse](https://job-boards.greenhouse.io/scaleai/jobs/4764483005) |
+| 5 | Manager, Finance Technology | Elastic | United States | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8463921&gh_jid=8463921) |
+| 5 | Senior Certificate Authority Process Engineer | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8489170?gh_jid=8489170) |
