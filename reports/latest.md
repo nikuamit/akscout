@@ -1,26 +1,26 @@
 # JobScout report for Amit Kumar Sahu
 
-_Generated 2026-12-15 22:32 UTC - 20 jobs_
+_Generated 2026-12-16 13:55 UTC - 20 jobs_
 
 | Score | Title | Company | Location | Link |
 |---|---|---|---|---|
-| 25 | Forward Deployed Engineer- Montreal, CA | Databricks | Montréal, Canada | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8980152002) |
-| 25 | Forward Deployed Engineer- Toronto, CA | Databricks | Toronto, Canada | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8980150002) |
-| 25 | Senior Solutions Architect (Thai Speaking) | MongoDB | Malaysia | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8486834) |
-| 25 | Solutions Architect - Dutch Speaking | MongoDB | Barcelona | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8487846) |
-| 10 | Deployment Strategist | Databricks | London, United Kingdom | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8969713002) |
-| 10 | Senior Engineering Manager, Security Foundations | Scale AI | San Francisco, CA | [greenhouse](https://job-boards.greenhouse.io/scaleai/jobs/4764248005) |
-| 10 | Senior Full-Stack Software Engineer (Defense), GPS | Scale AI | Doha, Qatar  | [greenhouse](https://job-boards.greenhouse.io/scaleai/jobs/4764342005) |
-| 5 | Finance & Strategy Analyst, Crypto | Stripe | SF, SEA, NYC, CHI  | [greenhouse](https://stripe.com/jobs/search?gh_jid=8477964) |
-| 5 | Payments Fraud Investigator | Stripe | Dublin, Ireland | [greenhouse](https://stripe.com/jobs/search?gh_jid=8486948) |
-| 5 | Program Manager, Solutions Architecture (Product Interlock) | Stripe | USA | [greenhouse](https://stripe.com/jobs/search?gh_jid=8465119) |
-| 5 | Solutions Architect, Canada | Stripe | Toronto, Canada | [greenhouse](https://stripe.com/jobs/search?gh_jid=8477562) |
-| 5 | Strategy & Operations Business Partner, International Renewals | Stripe | Dublin | [greenhouse](https://stripe.com/jobs/search?gh_jid=8476324) |
-| 5 | Lead Software Development Engineer | Razorpay | Bengaluru | [greenhouse](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005) |
-| 5 | Applications Engineer, Corporate Systems | Robinhood | Menlo Park, CA | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8348044?t=gh_src=&gh_jid=8348044) |
-| 5 | Software Engineer II, Backend | Robinhood | Menlo Park, CA; New York, NY | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src=&gh_jid=8477890) |
-| 5 | Staff Web Engineer, Advisory Products | Robinhood | Toronto, Canada | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8302246?t=gh_src=&gh_jid=8302246) |
-| 5 | AI Engineer – Forward Deployed Engineering (AI FDE) | Databricks | United States | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) |
-| 5 | Senior Cost Accountant | Scale AI | San Francisco, CA | [greenhouse](https://job-boards.greenhouse.io/scaleai/jobs/4764483005) |
-| 5 | Manager, Finance Technology | Elastic | United States | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8463921&gh_jid=8463921) |
-| 5 | Senior Certificate Authority Process Engineer | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8489170?gh_jid=8489170) |
+| 45 | Forward Deployed Engineer | Databricks | Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California; Mountain View, California; New York City, New York; Remote - California; San Francisco, California; Seattle, Washington | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002) |
+| 45 | Solutions Architect | MongoDB | Bengaluru | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8484523) |
+| 40 | Data Engineer | Takeda | USA - MA - Lexington | [workday](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/USA---MA---Lexington/Data-Engineer_R0193906) |
+| 25 | Senior Software Engineer, Backend (Analytics Engineering EU) | Affirm | Remote Spain | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8228475003) |
+| 25 | Senior Software Engineer, Backend (Analytics Engineering EU) | Affirm | Remote Poland | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8228477003) |
+| 10 | Technical Account Manager | Stripe | Sydney | [greenhouse](https://stripe.com/jobs/search?gh_jid=8384777) |
+| 10 | Staff Software Engineer, Backend (AI Enablement) | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8223487003) |
+| 5 | CRED store- growth and traffic | CRED | bengaluru | [lever](https://jobs.lever.co/cred/d35908c1-4a6f-409b-9312-75acb103d83d) |
+| 5 | Sr. Forward Deployed Engineer (Financial Services) | Databricks | Atlanta, Georgia | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8979816002) |
+| 5 | Sr. Forward Deployed Engineer (Financial Services) | Databricks | Philadelphia, Pennsylvania | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8979820002) |
+| 5 | Sr. Forward Deployed Engineer (Financial Services) | Databricks | Chicago, Illinois | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8979819002) |
+| 5 | Sr. Forward Deployed Engineer (Financial Services) | Databricks | Dallas, Texas | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8979817002) |
+| 5 | Sr. Forward Deployed Engineer (Financial Services) | Databricks | Central - United States | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8979814002) |
+| 5 | Sr. Forward Deployed Engineer (Financial Services) | Databricks | Boston, Massachusetts | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8979818002) |
+| 5 | Senior Engagement Manager | MongoDB | Bengaluru | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8491171) |
+| 5 | Senior Software Engineer, AI Security (Enterprise Security) | Gusto | Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid | [greenhouse](https://job-boards.greenhouse.io/gusto/jobs/8417534) |
+| 0 | Monetization and Contract Success (MACS) Specialist | Stripe | SEA | [greenhouse](https://stripe.com/jobs/search?gh_jid=8486680) |
+| 0 | People Operations Specialist, Offboarding | Stripe | Remote California, USA | [greenhouse](https://stripe.com/jobs/search?gh_jid=8438352) |
+| 0 | Sales Manager, Tax | Stripe | London | [greenhouse](https://stripe.com/jobs/search?gh_jid=8476316) |
+| 0 | Software Engineer, ProServ Operations | Stripe | Dublin | [greenhouse](https://stripe.com/jobs/search?gh_jid=8468513) |
