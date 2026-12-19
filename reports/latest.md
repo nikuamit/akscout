@@ -1,26 +1,26 @@
 # JobScout report for Amit Kumar Sahu
 
-_Generated 2026-12-18 09:05 UTC - 20 jobs_
+_Generated 2026-12-19 08:52 UTC - 20 jobs_
 
 | Score | Title | Company | Location | Link |
 |---|---|---|---|---|
-| 75 | Sr. Specialist Solutions Architect - Data Engineering & Warehousing UAE | Databricks | Dubai, United Arab Emirates | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8857994002) |
-| 30 | Senior Manager Control Tower | Meesho | Bangalore, Karnataka | [lever](https://jobs.lever.co/meesho/304e4b71-20d4-4dc1-ada3-42704198be95) |
-| 25 | Finance & Strategy Analyst Rotational Program | Stripe | San Francisco | [greenhouse](https://stripe.com/jobs/search?gh_jid=8325189) |
-| 25 | Finance & Strategy Intern | Stripe | San Francisco, New York | [greenhouse](https://stripe.com/jobs/search?gh_jid=8496305) |
-| 25 | Solutions Architect | MongoDB | Singapore | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8484336) |
-| 25 | Lead, Capital Strategy & Product | Flexport | Dallas, Texas, United States | [greenhouse](https://job-boards.greenhouse.io/flexport/jobs/8499950) |
-| 25 | Lead, Capital Strategy & Product | Flexport | San Francisco, California, United States | [greenhouse](https://job-boards.greenhouse.io/flexport/jobs/8488034) |
-| 10 | Sr. Solutions Engineer | Databricks | Colorado; Mountain View, California; New York City, New York; Seattle, Washington; United States | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8969901002) |
-| 10 | Sales Financial Analyst II  | Pinterest | San Francisco, CA, US; Los Angeles, CA, US; Seattle, WA, US | [greenhouse](https://www.pinterestcareers.com/jobs/?gh_jid=8474621) |
-| 5 | Implementation Specialist, GTM Accelerate (French Speaking) | Stripe | Dublin | [greenhouse](https://stripe.com/jobs/search?gh_jid=8477960) |
-| 5 | Solutions Architect, Canada | Stripe | Toronto, Canada | [greenhouse](https://stripe.com/jobs/search?gh_jid=8477560) |
-| 5 | Revenue Operations Lead (Compensation) | Affirm | Remote Canada | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8233608003) |
-| 5 | Revenue Operations Lead (Compensation) | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8233606003) |
-| 5 | Sr. Manager, Field Engineering - CustomerLake | Databricks | Berlin, Germany; Munich, Germany | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8990283002) |
-| 5 | Sr. Manager, Field Engineering - CustomerLake | Databricks | Amsterdam, Netherlands | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8990280002) |
-| 5 | Sr. Manager, Field Engineering - CustomerLake | Databricks | London, United Kingdom | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8979890002) |
-| 5 | Sr. Manager, Field Engineering - CustomerLake | Databricks | Paris, France | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8990273002) |
-| 5 | Partner Revenue Strategy & Operations Manager | Elastic | Barcelona, Spain | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8487240&gh_jid=8487240) |
-| 5 | Customer Engineer, Majors | Cloudflare | Distributed | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8497989?gh_jid=8497989) |
-| 5 | Senior Backend Engineer (Python), AI Platform: AI Model Services | GitLab | Remote, Poland; Remote, United Kingdom | [greenhouse](https://job-boards.greenhouse.io/gitlab/jobs/8988355002) |
+| 45 | Technical Services Engineer | MongoDB | Bengaluru; Gurugram | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8431899) |
+| 45 | (USA) Staff, Data Engineer | Walmart Global Tech | (USA) Together Building AR Bentonville Home Office | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Staff--Data-Engineer_R-2684645-1) |
+| 45 | (USA) Senior, Data Engineer | Walmart Global Tech | 2 Locations | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Moon-Pie-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Senior--Data-Engineer_R-2699178-1) |
+| 45 | (USA) Senior, Data Engineer | Walmart Global Tech | 2 Locations | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Moon-Pie-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Senior--Data-Engineer_R-2712288-1) |
+| 25 | Solutions Architect - Financial Services (Insurance) | Databricks | Boston, Massachusetts; Chicago, Illinois; New Jersey; New York; Washington, D.C. | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8992199002) |
+| 25 | Senior Technical Services Engineer, FedRamp Migration Factory | MongoDB | Austin; United States | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8429856) |
+| 10 | Security Risk Management Lead (Security Risk & Compliance) | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8227076003) |
+| 10 | Senior Software Engineer, Backend (PBA - Core) | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8040404003) |
+| 10 | Senior Software Engineer, Backend (PBA - Core) | Affirm | Remote Canada | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8040406003) |
+| 5 | Operations Associate, Financial Crimes EDD/PEP | Stripe | Bangalore  | [greenhouse](https://stripe.com/jobs/search?gh_jid=8102597) |
+| 5 | Staff Software Engineer, Transactional Databases | Stripe | Seattle | [greenhouse](https://stripe.com/jobs/search?gh_jid=8501360) |
+| 5 | Loan Funding & Servicing Operations Lead    | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8237191003) |
+| 5 | Senior Software Engineer, Backend (Code Standards) | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8230078003) |
+| 5 | Senior Software Engineer, Backend (Code Standards)  | Affirm | Remote Canada | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8230080003) |
+| 5 | Staff Software Engineer | Robinhood | Bellevue, WA | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8500641?t=gh_src=&gh_jid=8500641) |
+| 5 | Sr. Forward Deployed Engineer | Databricks | Toronto, Canada | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8980148002) |
+| 5 | Data Scientist, Web Security | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8495455?gh_jid=8495455) |
+| 5 | Senior Software Engineer, Network Performance & Reliability | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/7446340?gh_jid=7446340) |
+| 5 | Software Engineer, Application Security | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8495452?gh_jid=8495452) |
+| 5 | Intermediate Backend Engineer (Python), AI Platform: Evaluations | GitLab | Remote, Canada; Remote, United States | [greenhouse](https://job-boards.greenhouse.io/gitlab/jobs/8973357002) |
