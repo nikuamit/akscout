@@ -1,26 +1,23 @@
 # JobScout report for Amit Kumar Sahu
 
-_Generated 2026-12-19 08:52 UTC - 20 jobs_
+_Generated 2026-12-20 08:58 UTC - 17 jobs_
 
 | Score | Title | Company | Location | Link |
 |---|---|---|---|---|
-| 45 | Technical Services Engineer | MongoDB | Bengaluru; Gurugram | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8431899) |
-| 45 | (USA) Staff, Data Engineer | Walmart Global Tech | (USA) Together Building AR Bentonville Home Office | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Staff--Data-Engineer_R-2684645-1) |
-| 45 | (USA) Senior, Data Engineer | Walmart Global Tech | 2 Locations | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Moon-Pie-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Senior--Data-Engineer_R-2699178-1) |
-| 45 | (USA) Senior, Data Engineer | Walmart Global Tech | 2 Locations | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Moon-Pie-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Senior--Data-Engineer_R-2712288-1) |
-| 25 | Solutions Architect - Financial Services (Insurance) | Databricks | Boston, Massachusetts; Chicago, Illinois; New Jersey; New York; Washington, D.C. | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8992199002) |
-| 25 | Senior Technical Services Engineer, FedRamp Migration Factory | MongoDB | Austin; United States | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8429856) |
-| 10 | Security Risk Management Lead (Security Risk & Compliance) | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8227076003) |
-| 10 | Senior Software Engineer, Backend (PBA - Core) | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8040404003) |
-| 10 | Senior Software Engineer, Backend (PBA - Core) | Affirm | Remote Canada | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8040406003) |
-| 5 | Operations Associate, Financial Crimes EDD/PEP | Stripe | Bangalore  | [greenhouse](https://stripe.com/jobs/search?gh_jid=8102597) |
-| 5 | Staff Software Engineer, Transactional Databases | Stripe | Seattle | [greenhouse](https://stripe.com/jobs/search?gh_jid=8501360) |
-| 5 | Loan Funding & Servicing Operations Lead    | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8237191003) |
-| 5 | Senior Software Engineer, Backend (Code Standards) | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8230078003) |
-| 5 | Senior Software Engineer, Backend (Code Standards)  | Affirm | Remote Canada | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8230080003) |
-| 5 | Staff Software Engineer | Robinhood | Bellevue, WA | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8500641?t=gh_src=&gh_jid=8500641) |
-| 5 | Sr. Forward Deployed Engineer | Databricks | Toronto, Canada | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8980148002) |
-| 5 | Data Scientist, Web Security | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8495455?gh_jid=8495455) |
-| 5 | Senior Software Engineer, Network Performance & Reliability | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/7446340?gh_jid=7446340) |
-| 5 | Software Engineer, Application Security | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8495452?gh_jid=8495452) |
-| 5 | Intermediate Backend Engineer (Python), AI Platform: Evaluations | GitLab | Remote, Canada; Remote, United States | [greenhouse](https://job-boards.greenhouse.io/gitlab/jobs/8973357002) |
+| 45 | (USA) Staff, Data Engineer | Walmart Global Tech | (USA) SUNNYVALE TECH CORNERS BLDG 6 CA SUNNYVALE Home Office | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-SUNNYVALE-TECH-CORNERS-BLDG-6-CA-SUNNYVALE-Home-Office/XMLNAME--USA--Staff--Data-Engineer_R-2709299-1) |
+| 0 | Director, Data Science | Walmart Global Tech | IN KA BANGALORE Home Office Building 10 | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/Director--Data-Science_R-2728016-1) |
+| 0 | (USA) Senior, Data Analyst | Walmart Global Tech | (USA) Sparky Building AR Bentonville Home Office | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Sparky-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Senior--Data-Analyst_R-2634108-1) |
+| 0 | Manager, Tax Technology & Data | Walmart Global Tech | (USA) Maverick Building AR Bentonville Home Office | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Maverick-Building-AR-Bentonville-Home-Office/Manager--Tax---Technology-and-Data_R-2734086) |
+| 0 | (IND) DISTINGUISHED, DATA SCIENTIST | Walmart Global Tech | IN KA BANGALORE Home Office Building 10 | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/XMLNAME--IND--DISTINGUISHED--DATA-SCIENTIST_R-2732490-1) |
+| 0 | (USA) Senior, Data Scientist | Walmart Global Tech | (USA) Sam's Home Office AR Bentonville Home Office | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Sams-Home-Office-AR-Bentonville-Home-Office/XMLNAME--USA--Senior--Data-Scientist_R-2729881-1) |
+| 0 | (IND) SENIOR, DATA SCIENTIST | Walmart Global Tech | IN KA BANGALORE Home Office PTPP1 | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--SENIOR--DATA-SCIENTIST_R-2731229-1) |
+| 0 | (USA) Senior Manager, Data Analytics | Walmart Global Tech | (USA) Upstream Building AR Bentonville Home Office | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Upstream-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Senior-Manager--Data-Analytics_R-2729456-1) |
+| 0 | (USA) Senior Manager, Data Analytics | Walmart Global Tech | (USA) Upstream Building AR Bentonville Home Office | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Upstream-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Senior-Manager--Data-Analytics_R-2729452-1) |
+| 0 | (USA) Senior Manager, Data Science | Walmart Global Tech | (USA) Crossman Excellence Building CA SUNNYVALE Home Office | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Crossman-Excellence-Building-CA-SUNNYVALE-Home-Office/XMLNAME--USA--Senior-Manager--Data-Science_R-2715856-1) |
+| 0 | (USA) Manager, Advanced Analytics | Walmart Global Tech | 2 Locations | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Upstream-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Manager--Advanced-Analytics_R-2720258-1) |
+| 0 | Senior Manager, Advanced Analytics - Network Planning | Walmart Global Tech | Bentonville, AR | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Senior-Manager--Advanced-Analytics---Network-Planning_R-2731309) |
+| 0 | (USA) Senior Manager, Advanced Analytics (Technical Program Manager) | Walmart Global Tech | 2 Locations | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-San-Bruno---850-Cherry-CA-San-Bruno-Home-Office/XMLNAME--USA--Senior-Manager--Advanced-Analytics_R-2734465-1) |
+| 0 | (USA) Senior Manager, Advanced Analytics | Walmart Global Tech | (USA) Change Building AR Bentonville Home Office | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Change-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Senior-Manager--Advanced-Analytics_R-2732031-1) |
+| 0 | (USA) Director, Advanced Analytics | Walmart Global Tech | 2 Locations | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-San-Bruno---850-Cherry-CA-San-Bruno-Home-Office/XMLNAME--USA--Director--Advanced-Analytics_R-2729286-1) |
+| 0 | (USA) Senior Manager, Advanced Analytics | Walmart Global Tech | 2 Locations | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA--167-N-GREEN-ST-IL-CHICAGO-Home-Office/XMLNAME--USA--Senior-Manager--Advanced-Analytics_R-2732218-1) |
+| 0 | (USA) Senior Manager, Supply Chain Management - Supply Chain Fulfillment Reverse Data Analyst | Walmart Global Tech | (USA) Change Building AR Bentonville Home Office | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-Change-Building-AR-Bentonville-Home-Office/XMLNAME--USA--Senior-Manager--Supply-Chain-Management---Supply-Chain-Fulfillment-Reverse-Data-Analyst_R-2734159) |
