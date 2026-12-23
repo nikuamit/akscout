@@ -1,26 +1,26 @@
 # JobScout report for Amit Kumar Sahu
 
-_Generated 2026-12-22 09:47 UTC - 20 jobs_
+_Generated 2026-12-23 09:30 UTC - 20 jobs_
 
 | Score | Title | Company | Location | Link |
 |---|---|---|---|---|
-| 25 | Senior Internal Audit Analyst | MongoDB | Gurugram | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8456124) |
-| 25 | Senior Solutions Architect | MongoDB | Dubai | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8484154) |
-| 20 | Analytics Engineer, Finance & Strategy | Robinhood | Menlo Park, CA | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8464636?t=gh_src=&gh_jid=8464636) |
-| 10 | Backend Engineer, Datalake | Stripe | Dublin | [greenhouse](https://stripe.com/jobs/search?gh_jid=8318745) |
-| 10 | Senior Data Scientist, Brokerage | Robinhood | Menlo Park, CA; New York, NY | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8502577?t=gh_src=&gh_jid=8502577) |
-| 10 | Sr. Solutions Architect | Databricks | London, United Kingdom | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8980584002) |
-| 10 | Systems Reliability Engineer (SRE), Edge | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821) |
-| 10 | Staff Software Engineer (Go), Security Platform: Secrets Manager | GitLab | Remote, Poland | [greenhouse](https://job-boards.greenhouse.io/gitlab/jobs/8977328002) |
-| 5 | Operations Program Manager (Collections)  | Stripe | San Francisco, NYC | [greenhouse](https://stripe.com/jobs/search?gh_jid=8499999) |
-| 5 | Senior Product Manager | Razorpay | Bengaluru | [greenhouse](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005) |
-| 5 | Procurement Operations Manager  | Brex | New York, New York, United States | [greenhouse](https://www.brex.com/careers/8996058002?gh_jid=8996058002) |
-| 5 | Procurement Operations Manager  | Brex | San Francisco, California, United States | [greenhouse](https://www.brex.com/careers/8995881002?gh_jid=8995881002) |
-| 5 | Senior Revenue Operations Analyst- Strategy & Planning | Brex | San Francisco, California, United States | [greenhouse](https://www.brex.com/careers/8996086002?gh_jid=8996086002) |
-| 5 | Senior Revenue Operations Analyst- Strategy & Planning | Brex | New York, New York, United States | [greenhouse](https://www.brex.com/careers/8995856002?gh_jid=8995856002) |
-| 5 | Senior Revenue Operations Analyst- Strategy & Planning | Brex | Seattle, Washington, United States | [greenhouse](https://www.brex.com/careers/8996095002?gh_jid=8996095002) |
-| 5 | Senior Threat Intelligence Platform Engineer | Coinbase | Remote - USA | [greenhouse](https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296) |
-| 5 | Lakebase Sales Specialist, Benelux | Databricks | Amsterdam, Netherlands | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8569531002) |
-| 5 | Senior AI Platform Engineer, RevTech Engineering | Elastic | United States | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8486320&gh_jid=8486320) |
-| 5 | Senior Product Manager (Product Operations and Analytics) - Security Solutions | Elastic | United Kingdom | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8507448&gh_jid=8507448) |
-| 5 | Senior Product Manager (Product Operations and Analytics) - Security Solutions | Elastic | Portugal | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8507443&gh_jid=8507443) |
+| 75 | Sr. Data Engineer ( 3 - 5 years of exp in Java / Python / Go, Kafka, Flink, Hadoop, Pyspark) | Visa | IN - Bengaluru, India | [workday](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Sr-Data-Engineer---3---5-years-of-exp-in-Java---Python---Go--Kafka--Flink--Hadoop--Pyspark-_REF090672W) |
+| 75 | Specialist Solutions Architect - Data Engineering & Warehousing (Financial Services) | Databricks | United States | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8783416002) |
+| 65 | Data Engineer (06 months - 24 months experience in Java / Python / Go, Kafka, Flink, Hadoop) | Visa | IN - Bengaluru, India | [workday](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer--06-months---24-months-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF090671W) |
+| 65 | Data Engineer (1 - 2 years of experience in Java / Python / Go, Kafka, Flink, Hadoop) | Visa | IN - Bengaluru, India | [workday](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer--1---2-years-of-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF087958W) |
+| 45 | Analyst, Risk Management | Razorpay | Bengaluru | [greenhouse](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764692005) |
+| 45 | Product Support Engineer III | Samsara | Bengaluru - BLR2 | [greenhouse](https://www.samsara.com/company/careers/roles/8438515?gh_jid=8438515) |
+| 45 | SENIOR, DATA ENGINEER | Walmart Global Tech | IN TN CHENNAI Home Office Capita Land | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-TN-CHENNAI-Home-Office-Capita-Land/SENIOR--DATA-ENGINEER_R-2740495) |
+| 45 | Senior Data Engineer | Walmart Global Tech | Bentonville, AR | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Senior-Data-Engineer_R-2734587) |
+| 45 | Senior Data Engineer | Walmart Global Tech | Bentonville, AR | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Senior-Data-Engineer_R-2734015-1) |
+| 45 | Data Engineer III | Walmart Global Tech | Bentonville, AR | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Data-Engineer-III_R-2734514-1) |
+| 45 | Data Engineer III | Walmart Global Tech | Bentonville, AR | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Data-Engineer-III_R-2734481-1) |
+| 45 | Data Engineer III | Walmart Global Tech | Bentonville, AR | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Data-Engineer-III_R-2734591) |
+| 45 | Data Engineer III | Walmart Global Tech | Bentonville, AR | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Data-Engineer-III_R-2734161-1) |
+| 45 | Senior Data Engineer | Walmart Global Tech | Bentonville, AR | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Senior-Data-Engineer_R-2734309-1) |
+| 45 | Data Engineer III | Walmart Global Tech | Bentonville, AR | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Data-Engineer-III_R-2739695-1) |
+| 45 | Data Engineer III | Walmart Global Tech | Bentonville, AR | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Bentonville-AR/Data-Engineer-III_R-2734456-1) |
+| 40 | Data Engineer | Visa | US - Foster City, CA | [workday](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Foster-City-CA/Data-Engineer_REF088064W) |
+| 35 | Sr. Specialist Solutions Architect - AI Natives | Databricks | Remote - California; San Francisco, California; West Coast - United States | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8927380002) |
+| 30 | Forward-Deployed AI Accelerator (FDA) | Stripe | Seattle, San Francisco, Remote | [greenhouse](https://stripe.com/jobs/search?gh_jid=8506653) |
+| 30 | Analytics Engineer, Platforms Data Science | Robinhood | Menlo Park, CA | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582) |
