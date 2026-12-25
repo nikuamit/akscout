@@ -1,26 +1,26 @@
 # JobScout report for Amit Kumar Sahu
 
-_Generated 2026-12-24 09:46 UTC - 20 jobs_
+_Generated 2026-12-25 09:48 UTC - 20 jobs_
 
 | Score | Title | Company | Location | Link |
 |---|---|---|---|---|
-| 25 | Solutions Architect Greenfield Enterprise France | Databricks | Paris, France | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8966773002) |
-| 25 | Associate Technical Services Engineer | MongoDB | Vancouver | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8474124) |
-| 10 | Sr. Technical Solutions Engineer | Databricks | Tokyo, Japan | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8407883002) |
-| 5 | Account Executive, AI Startups - Grower | Stripe | San Francisco | [greenhouse](https://stripe.com/jobs/search?gh_jid=8404665) |
-| 5 | Product Marketing Lead | Affirm | Remote US | [greenhouse](https://job-boards.greenhouse.io/affirm/jobs/8236615003) |
-| 5 | Finance & Strategy Senior Analyst | Robinhood | Chicago, IL; Menlo Park, CA; New York, NY; Washington, DC | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8458051?t=gh_src=&gh_jid=8458051) |
-| 5 | Senior Software Engineer, Agentic Apps | Robinhood | Menlo Park, CA; New York, NY | [greenhouse](https://boards.greenhouse.io/robinhood/jobs/8507819?t=gh_src=&gh_jid=8507819) |
-| 5 | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | Databricks | New York City, New York; San Francisco, California | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) |
-| 5 | Sr. Forward Deployed Engineer | Databricks | Seoul, South Korea | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8963292002) |
-| 5 | Senior Customer Engineer, Enterprise - South Carolina | Cloudflare | Hybrid | [greenhouse](https://boards.greenhouse.io/cloudflare/jobs/8508389?gh_jid=8508389) |
-| 5 | Associate Technical Services Engineer, Cloud | MongoDB | Gurugram | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8511228) |
-| 5 | Associate Technical Services Engineer, Cloud | MongoDB | Bengaluru | [greenhouse](https://www.mongodb.com/careers/job/?gh_jid=8511249) |
-| 5 | Engineering Manager, Trigger and Catalogue | GitLab | Remote, United Kingdom | [greenhouse](https://job-boards.greenhouse.io/gitlab/jobs/8976312002) |
-| 5 | Manager, Support Engineering (EMEA) | GitLab | Remote, United Kingdom | [greenhouse](https://job-boards.greenhouse.io/gitlab/jobs/8995871002) |
-| 5 | Rotational Development Program | Flexport | San Francisco, California, United States | [greenhouse](https://job-boards.greenhouse.io/flexport/jobs/8512086) |
-| 5 | Sr. Manager, Core Operations | Samsara | Remote - US; USA | [greenhouse](https://www.samsara.com/company/careers/roles/8495108?gh_jid=8495108) |
-| 0 | Enterprise Account Executive: Platforms (Hunter) - French Speaking  | Stripe | Paris | [greenhouse](https://stripe.com/jobs/search?gh_jid=8485428) |
-| 0 | Legal AI & Technology Partner | Stripe | Chicago, IL | [greenhouse](https://stripe.com/jobs/search?gh_jid=8509491) |
-| 0 | Marketing Operations, Events Program Manager | Stripe | San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US | [greenhouse](https://stripe.com/jobs/search?gh_jid=8501492) |
-| 0 | Staff Software Engineer, Network Primitives | Stripe | New York, NY | [greenhouse](https://stripe.com/jobs/search?gh_jid=8470904) |
+| 65 | SENIOR, DATA ENGINEER | Walmart Global Tech | IN KA BANGALORE Home Office PTPP1 | [workday](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/SENIOR--DATA-ENGINEER_R-2734909) |
+| 25 | Solutions Architect (Pre-sales) – Manufacturing & Automotive | Databricks | Tokyo, Japan | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8974241002) |
+| 15 | Specialist Solutions Architect (Data Warehousing)  | Databricks | Tokyo, Japan | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8999628002) |
+| 10 | デリバリーソリューションアーキテクト | Databricks | Tokyo, Japan | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8578146002) |
+| 10 | Senior Revenue Analytics Analyst  | GitLab | Remote, United States | [greenhouse](https://job-boards.greenhouse.io/gitlab/jobs/8999384002) |
+| 5 | Workday Integration Developer | Databricks | Bengaluru, India | [greenhouse](https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002) |
+| 0 | Senior Manager, Enterprise Customer Success | Brex | New York, New York, United States | [greenhouse](https://www.brex.com/careers/8999721002?gh_jid=8999721002) |
+| 0 | Senior Manager, Enterprise Customer Success | Brex | San Francisco, California, United States | [greenhouse](https://www.brex.com/careers/8999725002?gh_jid=8999725002) |
+| 0 | Senior Manager, Enterprise Customer Success | Brex | Seattle, Washington, United States | [greenhouse](https://www.brex.com/careers/8999726002?gh_jid=8999726002) |
+| 0 | Senior Manager, Enterprise Customer Success | Brex | Vancouver, British Columbia, Canada | [greenhouse](https://www.brex.com/careers/8999727002?gh_jid=8999727002) |
+| 0 | Senior Product Marketing Manager | Brex | San Francisco, California, United States | [greenhouse](https://www.brex.com/careers/8999765002?gh_jid=8999765002) |
+| 0 | Portfolio Analyst | Elastic | Barcelona, Spain | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8502498&gh_jid=8502498) |
+| 0 | Public Sector Account Executive | Elastic | Italy | [greenhouse](https://jobs.elastic.co/jobs?gh_jid=8500531&gh_jid=8500531) |
+| 0 | New Business Account Executive - DACH | GitLab | Remote, Germany | [greenhouse](https://job-boards.greenhouse.io/gitlab/jobs/8998729002) |
+| 0 | Senior Solutions Architect (West) | GitLab | Remote, United States | [greenhouse](https://job-boards.greenhouse.io/gitlab/jobs/8997893002) |
+| 0 | Solutions Architect - Financial Services | GitLab | Remote, United States | [greenhouse](https://job-boards.greenhouse.io/gitlab/jobs/8995480002) |
+| 0 | Solutions Architect (SMB) | GitLab | Remote, United States | [greenhouse](https://job-boards.greenhouse.io/gitlab/jobs/8997945002) |
+| 0 | Ocean Freight Manager | Flexport | Sao Paulo | [greenhouse](https://job-boards.greenhouse.io/flexport/jobs/8410830) |
+| 0 | Counsel | Samsara | London - UK2 | [greenhouse](https://www.samsara.com/company/careers/roles/8487570?gh_jid=8487570) |
+| 0 | Program Manager, Finance – Order-to-Cash Escalations | Samsara | Remote - UK | [greenhouse](https://www.samsara.com/company/careers/roles/8433718?gh_jid=8433718) |
